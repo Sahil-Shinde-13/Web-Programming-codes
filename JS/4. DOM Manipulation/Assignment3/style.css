@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    padding-bottom: 20px;
+}
+.main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+input{
+    margin-left: 20px;
+}
+
+#btn{
+    margin-top: 20px;
+}

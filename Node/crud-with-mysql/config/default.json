@@ -1,0 +1,11 @@
+{
+    "applicationPort": 8080,
+    "dbConnection": {
+        "host": "localhost",
+        "port": 3306,
+        "user": "root",
+        "password": "Sahil@147258",
+        "database": "DemoDB"
+    }
+}
+
